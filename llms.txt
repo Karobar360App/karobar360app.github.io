@@ -2,7 +2,7 @@
 
 > Karobar360 is an offline shop app for Windows and Android, made in Pakistan. Bills, udhaar khata, stock, purchases and cash drawer in one place, in Urdu and English.
 
-Karobar360 is not in the stores yet. The Windows version is being prepared for the Microsoft Store. Until then, trial shops get it directly and use it free.
+Karobar360 is ready for Windows and Android. Download it free from this website.
 
 It is the paper register of a Pakistani shop, made digital. You write what you sold, who took udhaar and what you spent. The app does all the sums: the bill, the khata, the stock, the cash drawer and the profit. Everything stays on your own computer or phone.
 
@@ -93,7 +93,7 @@ Print, or send on WhatsApp.
 - What is Karobar360? Karobar360 is an offline shop management app from Pakistan. It keeps bills, udhaar khata, stock, purchases, suppliers and the cash drawer in one register, in Urdu and English.
 - Does it work without internet? Yes. Billing, udhaar, stock and reports work without internet. You need internet only to send something, for example on WhatsApp.
 - Is it a khata app or a billing (POS) app? Both. A bill on udhaar goes into the khata of that customer by itself, and the stock goes down at the same time.
-- How can I download it? It will come to the Microsoft Store for Windows. Until then, write on WhatsApp and you get it directly for a trial.
+- How can I download it? Karobar360 is ready for Windows and Android. Download it free from this website.
 - What does it cost? It is free for trial shops now. The later price is not decided yet and will be written here.
 - What happens if my computer breaks? Bring the shop back from a backup file on a new computer. Keep a copy on a USB drive or in the cloud, because a copy on the broken computer cannot help.
 - Do I need a printer or a scanner? No. You can send the bill as a PDF on WhatsApp and search items by name.
@@ -101,6 +101,7 @@ Print, or send on WhatsApp.
 ## Links
 - [English page](https://karobar360app.github.io/)
 - [Urdu page](https://karobar360app.github.io/ur/)
+- [Download](https://karobar360app.github.io/download.html)
 - [Guide: shop problems and answers](https://karobar360app.github.io/guide.html)
 - [Privacy policy](https://karobar360app.github.io/privacy.html)
 
