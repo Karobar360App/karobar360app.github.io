@@ -101,6 +101,7 @@ Print, or send on WhatsApp.
 ## Links
 - [English page](https://karobar360app.github.io/)
 - [Urdu page](https://karobar360app.github.io/ur/)
+- [Guide: shop problems and answers](https://karobar360app.github.io/guide.html)
 - [Privacy policy](https://karobar360app.github.io/privacy.html)
 
 ## Developer
