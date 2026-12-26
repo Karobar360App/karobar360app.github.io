@@ -1,0 +1,110 @@
+# Karobar360
+
+> Karobar360 is an offline shop app for Windows and Android, made in Pakistan. Bills, udhaar khata, stock, purchases and cash drawer in one place, in Urdu and English.
+
+Karobar360 is not in the stores yet. The Windows version is being prepared for the Microsoft Store. Until then, trial shops get it directly and use it free.
+
+It is the paper register of a Pakistani shop, made digital. You write what you sold, who took udhaar and what you spent. The app does all the sums: the bill, the khata, the stock, the cash drawer and the profit. Everything stays on your own computer or phone.
+
+## Fast billing
+Serve the customer before he gets impatient.
+- Find an item with a few letters, even with a spelling mistake
+- Scan barcodes with a scanner
+- Repeat the last bill of a customer with one press
+- Put a bill on hold and serve the next customer
+- Take cash, wallet and udhaar in the same bill
+- Press the note you got and see the change to give back
+- Retail and wholesale rates
+
+## Udhaar given
+Know who owes you, and since when.
+- A khata for every customer
+- An udhaar limit and a date to pay
+- A list of the people to ask today
+- WhatsApp, SMS or call with the message ready
+- Statement of the khata as a PDF
+- Automatic reminders by SMS from an Android phone
+
+## Udhaar taken
+Pay your suppliers on time.
+- A khata for every supplier
+- What to pay today, and what comes next
+- Purchase orders and purchases
+- Rates of all suppliers side by side
+- Return bad goods and claim the money
+- Money borrowed from a friend or lender
+
+## Items and stock
+Never say "it is finished" by surprise.
+- Had, sold and left for each item
+- A red mark when an item runs low
+- Expiry dates and batches for medicines and food
+- Designs and colours for cloth
+- Open a 50 kg bag and sell it loose
+- Ration packs and other bundles
+- Items that do not sell, and the money stuck in them
+
+## Cash and online money
+Know where every rupee is.
+- Cash drawer, JazzCash, Easypaisa and bank kept apart
+- Compare bank messages with your khata
+- Expenses, with monthly costs like rent
+- Count the notes and close the day
+- Find the sale that nobody wrote down
+
+## Profit and reports
+Real numbers, not a guess.
+- Profit of today and of this month
+- Hide the profit with one press
+- Top sold items of any day
+- The register page of any old date
+- A PDF when you close the day
+- A check that adds up all your books again
+
+## Helpers
+Leave the counter without worry.
+- Cashier mode hides cost, profit and suppliers
+- Each helper has his own PIN
+- Count the cash at every change of shift
+- Orders from a phone over the shop Wi-Fi
+- A list of who changed what
+
+## Bills that look good
+Print, or send on WhatsApp.
+- A4 bill or 80 mm receipt
+- PDF on WhatsApp, no printer needed
+- Your logo, stamp and shop name in Urdu
+- A QR code so the customer can pay you
+- Small, normal or large letters
+
+## Suitable for
+- a kiryana, wholesale, mobile, hardware, cloth or medical shop
+- customers who buy on udhaar
+- a slow internet connection, or none
+- a Windows PC or an Android phone
+
+## Not suitable for
+- one shared record for several branches
+- your record online, to open anywhere
+- an iPhone app
+- an FBR tax connection
+
+## Questions
+- What is Karobar360? Karobar360 is an offline shop management app from Pakistan. It keeps bills, udhaar khata, stock, purchases, suppliers and the cash drawer in one register, in Urdu and English.
+- Does it work without internet? Yes. Billing, udhaar, stock and reports work without internet. You need internet only to send something, for example on WhatsApp.
+- Is it a khata app or a billing (POS) app? Both. A bill on udhaar goes into the khata of that customer by itself, and the stock goes down at the same time.
+- How can I download it? It will come to the Microsoft Store for Windows. Until then, write on WhatsApp and you get it directly for a trial.
+- What does it cost? It is free for trial shops now. The later price is not decided yet and will be written here.
+- What happens if my computer breaks? Bring the shop back from a backup file on a new computer. Keep a copy on a USB drive or in the cloud, because a copy on the broken computer cannot help.
+- Do I need a printer or a scanner? No. You can send the bill as a PDF on WhatsApp and search items by name.
+
+## Links
+- [English page](https://karobar360app.github.io/)
+- [Urdu page](https://karobar360app.github.io/ur/)
+- [Privacy policy](https://karobar360app.github.io/privacy.html)
+
+## Developer
+Muhammad Waqas, Pakistan. WhatsApp +923188686688
+- [LinkedIn](https://www.linkedin.com/in/muhammadwaqas151472/)
+- [GitHub](https://github.com/Waqashaider512)
+- [Freelancer](https://www.freelancer.pk/u/waqashhaider)
