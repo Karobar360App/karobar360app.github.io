@@ -15,6 +15,8 @@
 - Stock that goes down with every bill, and an alert when an item is running low
 - Cash count at night that shows how much is missing
 - Separate access for the owner and the cashier
+- Items and customers from Excel, and one Excel file for your accountant
+- Quotations, instalments and barcode labels ([see them](https://karobar360app.github.io/new.html))
 - Ready lists for 79 kinds of business
 
 ## Install it safely
