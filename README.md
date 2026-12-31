@@ -1,10 +1,10 @@
 # Karobar360
 
-**A free shop accounts app for shopkeepers in Pakistan.** Write one line, as you do in your paper register, and the app makes the bill, updates the stock and writes the udhaar. It works without internet, in Urdu and English.
+**A free shop accounts app for shopkeepers in Pakistan.** Press the items, save the bill, and the app updates the stock and writes the udhaar. It works without internet, in Urdu and English.
 
-پاکستان کے دکانداروں کے لیے مفت ایپ۔ جیسے رجسٹر میں لکھتے ہیں، ویسے ہی لکھیں۔ باقی حساب ایپ خود کرے گی۔
+پاکستان کے دکانداروں کے لیے مفت ایپ۔ آئٹم دبائیں اور بل محفوظ کریں۔ باقی حساب ایپ خود کرے گی۔
 
-**[Download for Windows or Android](https://karobar360app.github.io/download.html)** | **[اردو میں ڈاؤن لوڈ کریں](https://karobar360app.github.io/ur/download.html)**
+**[Download for Windows](https://karobar360app.github.io/download.html)** | **[اردو میں ڈاؤن لوڈ کریں](https://karobar360app.github.io/ur/download.html)**
 
 [![Karobar360](img/share.png)](https://karobar360app.github.io)
 
@@ -14,7 +14,8 @@
 - Udhaar khata for every customer, with reminders on WhatsApp
 - Stock that goes down with every bill, and an alert when an item is running low
 - Cash count at night that shows how much is missing
-- Separate access for the owner and the cashier
+- One name for all colours, sizes and brands of an item
+- Owner records behind a PIN, and separate access for each worker
 - Items and customers from Excel, and one Excel file for your accountant
 - Quotations, instalments and barcode labels ([see them](https://karobar360app.github.io/new.html))
 - Ready lists for 79 kinds of business
