@@ -25,11 +25,9 @@
 | Your device | File |
 |---|---|
 | Windows 10 or 11 (64-bit) | `Karobar360-Setup.exe` |
-| Android phone | `Karobar360-Android.apk` |
-| Older Android phone (32-bit) | `Karobar360-Android-old-phones.apk` |
 
 1. Take the files only from the [Download page](https://karobar360app.github.io/download.html) or from [Releases](https://github.com/Karobar360App/karobar360app.github.io/releases/latest).
-2. The app is new, so Windows or your phone may show a warning. The Download page explains what it means and lists the SHA-256 number of every file, so you can check that yours is the real one.
+2. The app is new, so Windows may show a warning. The Download page explains what it means and lists the SHA-256 number of the file, so you can check that yours is the real one.
 3. To update, make a backup in the app and install the new version over the old one. Your record stays.
 
 ## Your record stays with you
